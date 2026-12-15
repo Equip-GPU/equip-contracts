@@ -2,7 +2,7 @@
   <img src=".github/assets/logo-equip.png" alt="EQUIP logo" width="112" height="112" />
 </p>
 
-<h1 align="center">equip-contracts</h1>
+<h1 align="center">Equip Contracts</h1>
 
 <p align="center">
   <b>AI equity in, GPU power out.</b><br />
@@ -13,8 +13,8 @@
   <a href="https://equipgpu.com">Website</a> ·
   <a href="https://equipgpu.com/docs">Docs</a> ·
   <a href="https://x.com/EquipGPU">X</a> ·
-  <a href="https://github.com/Equip-GPU/equip-backend">equip-backend</a> ·
-  <a href="https://github.com/Equip-GPU/equip-web">equip-web</a>
+  <a href="https://github.com/Equip-GPU/equip-backend">Equip Backend</a> ·
+  <a href="https://github.com/Equip-GPU/equip-web">Equip Web</a>
 </p>
 
 <p align="center">
@@ -203,8 +203,8 @@ Foundry keystore or a hardware wallet.
 
 | Repository | Contents |
 |---|---|
-| [`equip-backend`](https://github.com/Equip-GPU/equip-backend) | API, worker and indexer; includes this repository as the `contracts/` submodule for ABI generation and chain tests |
-| [`equip-web`](https://github.com/Equip-GPU/equip-web) | Web app at [equipgpu.com](https://equipgpu.com) |
+| [Equip Backend](https://github.com/Equip-GPU/equip-backend) | API, worker and indexer; includes this repository as the `contracts/` submodule for ABI generation and chain tests |
+| [Equip Web](https://github.com/Equip-GPU/equip-web) | Web app at [equipgpu.com](https://equipgpu.com) |
 
 ## Risk
 
