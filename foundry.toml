@@ -1,0 +1,51 @@
+# EQUIP contracts (Phase 3, interface candidate-v1).
+# Compiler pin and EVM target: OQ-61. Cancun opcodes (PUSH0, TSTORE, TLOAD, MCOPY) were verified on
+# Robinhood Chain 4663 and 46630 with a read-only eth_call probe on 2026-12-02 (docs/evidence/phase-3).
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["dependencies"]
+solc_version = "0.8.39"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+bytecode_hash = "none"
+cbor_metadata = true
+ffi = false
+fs_permissions = [{ access = "read-write", path = "./deployments" }, { access = "read", path = "./out" }, { access = "read", path = "./test/fixtures" }]
+extra_output = ["storageLayout"]
+ignored_warnings_from = ["dependencies"]
+
+[lint]
+lint_on_build = false
+
+[fuzz]
+runs = 1000
+seed = "0x4c4154454e54"
+
+[invariant]
+runs = 256
+depth = 64
+fail_on_revert = false
+show_metrics = true
+
+[profile.ci.fuzz]
+runs = 5000
+
+[profile.ci.invariant]
+runs = 512
+depth = 128
+
+[soldeer]
+remappings_generate = false
+remappings_regenerate = false
+remappings_location = "txt"
+recursive_deps = false
+
+[dependencies]
+forge-std = "1.11.0"
+"@openzeppelin-contracts" = "5.6.1"
+"@openzeppelin-contracts-upgradeable" = "5.6.1"

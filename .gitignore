@@ -1,0 +1,35 @@
+# Foundry build output, caches and dependencies
+out/
+cache/
+dependencies/
+foundry-pp/
+
+# Local chain artefacts are never deployment records
+broadcast/**/31337/
+deployments/31337.json
+deployments/*.dry-run.json
+deployments/*.fork-rehearsal.json
+deployments/*.simulation.json
+broadcast/**/dry-run/
+*.keystore
+
+# Environment files (only .env.example and the public deploy inputs are committed)
+.env
+.env.*
+!.env.example
+!deployments/4663.deploy-inputs.env
+
+# Secrets (never commit)
+*.pem
+*.key
+keystore/
+
+# Agent instruction files stay local
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# OS and editor files
+.DS_Store
+*.log
+node_modules/

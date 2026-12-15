@@ -1,0 +1,12 @@
+{
+  "chainId": 4663,
+  "factory": "0x4e1DCf7AD4e460CfD30791CCC4F9c8a4f820ec67",
+  "governance": "0x147c23930ce895DDCA2eCDE7cF6aF3D2883675D9",
+  "governanceThreshold": 3,
+  "operations": "0x7b6ec8297B0Ac6583e64269d1efBe107d3f24a69",
+  "operationsThreshold": 2,
+  "pauser": "0xF9751897F4066eD295c8FB489447Bf926E4C10C4",
+  "pauserThreshold": 2,
+  "saltNonce": 4663001,
+  "singleton": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762"
+}

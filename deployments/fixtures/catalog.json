@@ -1,0 +1,81 @@
+{
+  "note": "TESTNET/LOCAL FIXTURE ONLY. Generated from packages/db/src/fixtures.ts by packages/chain/scripts/export-fixtures.mts. Do not edit by hand.",
+  "providerIds": [
+    "0xb77e1fe7a9337dac56b643781a47396b1fd6e76703009cd1568b858b75daaa91",
+    "0x9b715592c2da49df65e97a3049221e36e758cdade551a6eafdf2785ff50e5df6"
+  ],
+  "providerSupplyModels": [
+    0,
+    1
+  ],
+  "providerUris": [
+    "equip-fixture://provider/demo-provider-a",
+    "equip-fixture://provider/demo-provider-b"
+  ],
+  "skuIds": [
+    "0x769af5a1511d2235c1cc03c5e91912bd9a3f36d9f3f2b1114bd3a2d6adcdf0f8",
+    "0x7636cd4a597efc388dd73d9dc54f7fb5429aaf44289edad73226077f6e402df8",
+    "0x02596bc0d33111670cfbfe6a3108b0b573f608b3f16c48c0333157c140e2fe5d",
+    "0x71cf7e319f9ea45ec666b1c5dae09f144a97ac5777a8702781014db5a1ce7408",
+    "0xd9b52f714f20cd89138bd0f94f111aeb0a253edbc1945f66c3fbf5f06f245881",
+    "0x9698cf9ec4b800113b8f54a625e905ab5cfb36d21c7ad9544a1b8f4a69e150bd",
+    "0x2fb40218a902d5038eee76ead6624712c54f816b0a5c6e5ff5358f16aa7583ca",
+    "0xbf0cfbd7ad92395ed64ae2a080fc0ea3a2a532c3320cd646d0b37dd8e4d6ee44",
+    "0x234ab8af1cc536848b293ace8f5ea804c18444b824f0ca7fc422136db3eebf1e"
+  ],
+  "skuProviderIndex": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "skuPrices": [
+    "2500000",
+    "2720000",
+    "1350000",
+    "980000",
+    "5400000",
+    "5850000",
+    "3600000",
+    "860000",
+    "420000"
+  ],
+  "skuGpuTypes": [
+    "H100-80GB",
+    "H100-80GB",
+    "A100-80GB",
+    "A100-40GB",
+    "B200-180GB",
+    "B200-180GB",
+    "H200-141GB",
+    "L40S-48GB",
+    "RTX 4090-24GB"
+  ],
+  "skuMaxUnits": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "skuSlugs": [
+    "h100-eun",
+    "h100-aps",
+    "a100-euw",
+    "a100-aps",
+    "b200-eun",
+    "b200-mec",
+    "h200-euw",
+    "l40s-apn",
+    "4090-euc"
+  ]
+}
